@@ -1,0 +1,42 @@
+{
+  "name": "v1",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "knip": "knip"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "d3-array": "^3.2.4",
+    "d3-ease": "^3.0.1",
+    "d3-scale": "^4.0.2",
+    "d3-transition": "^3.0.1",
+    "next": "16.2.1",
+    "papaparse": "^5.5.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/d3": "^7.4.3",
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-scale": "^4.0.9",
+    "@types/node": "^20.19.39",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1",
+    "knip": "^6.7.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^4",
+    "typescript": "^5.9.3"
+  }
+}
